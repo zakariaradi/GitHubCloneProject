@@ -1,2 +1,1 @@
-Objective: Practice branching, merging, and conflict resolution in Git
-Modification in feature-greeting branch.
+Objective: Practice branching, Merging, and conflict resolution in Git Modification in main branch.
